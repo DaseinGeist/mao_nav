@@ -96,6 +96,13 @@ export const mockData = {
           "url": "https://nexttodo.geist.qzz.io/",
           "description": "",
           "icon": "https://github.com/JunieXD/NextTodo/raw/main/apps/web/public/icon.svg"
+        },
+        {
+          "id": "site-1795265697617",
+          "name": "Octopus--硅谷",
+          "url": "https://octopus.geist.de5.net/",
+          "description": "",
+          "icon": "https://github.com/bestruirui/octopus/raw/master/web/public/logo.svg"
         }
       ]
     },
