@@ -14,6 +14,13 @@ export const mockData = {
           "icon": "https://raw.githubusercontent.com/vernesong/OpenClash/dev/img/logo.png"
         },
         {
+          "id": "site-1795265697617",
+          "name": "SV Octopus",
+          "url": "https://octopus.geist.de5.net/",
+          "description": "",
+          "icon": "https://github.com/bestruirui/octopus/raw/master/web/public/logo.svg"
+        },
+        {
           "id": "site-1793179855986",
           "name": "Oracle Octopus",
           "url": "https://octopus.geist.qzz.io",
@@ -47,13 +54,6 @@ export const mockData = {
           "url": "https://rag-agent.dafulitu.workers.dev/",
           "description": "",
           "icon": "https://datawhalechina.github.io/all-in-rag/logo.svg"
-        },
-        {
-          "id": "site-1793891832971",
-          "name": "OneFrog",
-          "url": "https://onefrog.geist.qzz.io/",
-          "description": "",
-          "icon": "https://github.com/llc370219/onefrog/raw/main/web/public/assets/onefrog-logo-readme.png"
         },
         {
           "id": "site-1793939671572",
@@ -92,17 +92,10 @@ export const mockData = {
         },
         {
           "id": "site-1794501341889",
-          "name": "Nexttodo",
+          "name": "NextTodo",
           "url": "https://nexttodo.geist.qzz.io/",
           "description": "",
           "icon": "https://github.com/JunieXD/NextTodo/raw/main/apps/web/public/icon.svg"
-        },
-        {
-          "id": "site-1795265697617",
-          "name": "Octopus--硅谷",
-          "url": "https://octopus.geist.de5.net/",
-          "description": "",
-          "icon": "https://github.com/bestruirui/octopus/raw/master/web/public/logo.svg"
         }
       ]
     },
