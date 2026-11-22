@@ -253,6 +253,13 @@ export const mockData = {
           "url": "https://linux.do/t/topic/3216176",
           "description": "",
           "icon": ""
+        },
+        {
+          "id": "site-1795321527467",
+          "name": "自建代理节点教程",
+          "url": "https://linux.do/t/topic/1750919",
+          "description": "自建代理节点教程——零基础从头搭建你的专属 VLESS+Reality 节点",
+          "icon": ""
         }
       ]
     },
