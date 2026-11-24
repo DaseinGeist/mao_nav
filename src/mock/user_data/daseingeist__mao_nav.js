@@ -231,6 +231,13 @@ export const mockData = {
           "url": "https://gmail.com/",
           "description": "",
           "icon": "https://www.faviconextractor.com/favicon/gmail.com"
+        },
+        {
+          "id": "site-1795533274286",
+          "name": "Ice TV",
+          "url": "https://or2.indevs.in/",
+          "description": "L站登录",
+          "icon": "https://or2.indevs.in/icons/icon-192x192.png?v=0.7.4-dev.6"
         }
       ]
     },
