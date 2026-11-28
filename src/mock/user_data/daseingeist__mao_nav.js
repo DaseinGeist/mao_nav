@@ -409,6 +409,20 @@ export const mockData = {
           "url": "https://www.qmsjmfb.com/en.php",
           "description": "",
           "icon": ""
+        },
+        {
+          "id": "site-1795880236389",
+          "name": "Nex SMS",
+          "url": "https://nexsms.net/",
+          "description": "全球短信接码平台\n\n全球号码\n即刻接收验证码\n保护您的隐私，无需实体卡。覆盖 200+ 国家，50 万+ 活跃号码，支持 ChatGPT、Telegram、WhatsApp 等上万种平台。",
+          "icon": "https://nexsms.net/logo.png"
+        },
+        {
+          "id": "site-1795880313422",
+          "name": "NexMask",
+          "url": "https://nexmask.net/",
+          "description": "真实身份，只留给自己。\n每一次注册、订阅和验证，都用 NexMask 签发的别名与临时邮箱去应对；配上真实格式的随机地址身份，你的真实邮箱和住址从不出库。",
+          "icon": "https://nexmask.net/logo-420-light.png"
         }
       ]
     }
