@@ -223,6 +223,13 @@ export const mockData = {
           "url": "https://ip.skk.moe/",
           "description": "",
           "icon": ""
+        },
+        {
+          "id": "site-1795876087463",
+          "name": "GmailBuy",
+          "url": "https://gmailbuy.com/",
+          "description": "",
+          "icon": ""
         }
       ]
     },
