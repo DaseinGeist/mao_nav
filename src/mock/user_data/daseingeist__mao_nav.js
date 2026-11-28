@@ -96,6 +96,13 @@ export const mockData = {
           "url": "https://nexttodo.geist.qzz.io/",
           "description": "",
           "icon": "https://github.com/JunieXD/NextTodo/raw/main/apps/web/public/icon.svg"
+        },
+        {
+          "id": "site-1795866487898",
+          "name": "🍔 LD士多",
+          "url": "https://ldcstore.com/",
+          "description": "LinuxDo社区 虚拟物品与服务 兑换中心\n\n快使用你的 社区积分 兑换物品吧",
+          "icon": "https://ldcstore.com/brand/store-mark.svg"
         }
       ]
     },
