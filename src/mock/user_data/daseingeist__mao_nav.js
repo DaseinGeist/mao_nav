@@ -230,6 +230,13 @@ export const mockData = {
           "url": "https://dl.awe0.com/",
           "description": "去水印视频图片下载\n抖音 · TikTok · 哔哩哔哩\n无水印 · 高清 · 免费 · 无需注册",
           "icon": "https://dl.awe0.com/logo.svg"
+        },
+        {
+          "id": "site-1795942455071",
+          "name": "SpiderAI",
+          "url": "https://spiderai.fun/#usage",
+          "description": "查看和分析你的 API 使用历史。",
+          "icon": ""
         }
       ]
     },
