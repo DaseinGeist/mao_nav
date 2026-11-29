@@ -190,13 +190,6 @@ export const mockData = {
           "icon": "https://tse3-mm.cn.bing.net/th/id/OIP-C.TxSYgKbGVNPJ2dFGSeCBvQHaHa?w=172&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
         },
         {
-          "id": "site-1793180263309",
-          "name": "My IP",
-          "url": "https://myip.geist.qzz.io",
-          "description": "",
-          "icon": "https://avatars.githubusercontent.com/u/1546290?s=60&v=4"
-        },
-        {
           "id": "site-1793181996788",
           "name": "GPTFree号",
           "url": "https://wzyp.cn/item/8vkclg?utm_source=priceai&utm_medium=card_offer&utm_campaign=priceai_card_shop&utm_content=id-gw95jn",
@@ -228,7 +221,7 @@ export const mockData = {
           "id": "site-1795876087463",
           "name": "GmailBuy",
           "url": "https://gmailbuy.com/",
-          "description": "",
+          "description": "挺拉胯的说实话，货源不大行",
           "icon": ""
         },
         {
