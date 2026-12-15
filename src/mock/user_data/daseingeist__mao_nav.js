@@ -358,6 +358,13 @@ export const mockData = {
           "url": "https://github.com/PopostAI/popost/",
           "description": "给 AI Agent 用的爆款图文/短视频“代码化”复刻工具（Skill）",
           "icon": ""
+        },
+        {
+          "id": "site-1797355142548",
+          "name": "Closure",
+          "url": "https://aoharucat.github.io/Closure/",
+          "description": "一款开源、本地优先的百万字级 AI 小说创作 IDE 与长篇叙事操作系统",
+          "icon": ""
         }
       ]
     },
