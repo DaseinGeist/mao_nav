@@ -351,6 +351,13 @@ export const mockData = {
           "url": "https://linux.do/t/topic/3267373",
           "description": "最平民的 ESIM: Voxi 使用 App 拉起 Wifi Calling 指南",
           "icon": ""
+        },
+        {
+          "id": "site-1797354998977",
+          "name": "Popost",
+          "url": "https://github.com/PopostAI/popost/",
+          "description": "给 AI Agent 用的爆款图文/短视频“代码化”复刻工具（Skill）",
+          "icon": ""
         }
       ]
     },
