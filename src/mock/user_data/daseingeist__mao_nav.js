@@ -365,6 +365,13 @@ export const mockData = {
           "url": "https://aoharucat.github.io/Closure/",
           "description": "一款开源、本地优先的百万字级 AI 小说创作 IDE 与长篇叙事操作系统",
           "icon": ""
+        },
+        {
+          "id": "site-1797575610469",
+          "name": "完整日区学生 Gemini攻略",
+          "url": "https://linux.do/t/topic/3382066",
+          "description": "",
+          "icon": ""
         }
       ]
     },
