@@ -497,23 +497,9 @@ export const mockData = {
       "sites": [
         {
           "id": "site-1797931656492",
-          "name": "付款资料 2",
+          "name": "Google Payments付款中心",
           "url": "https://payments.google.com/settings",
           "description": "谷歌商店的付款资料，家庭组看这个",
-          "icon": ""
-        },
-        {
-          "id": "site-1797931780649",
-          "name": "谷歌云控制台",
-          "url": "https://console.cloud.google.com/",
-          "description": "可以辅助验证登录，如果电脑上登不上反重力的话",
-          "icon": ""
-        },
-        {
-          "id": "site-1797931600179",
-          "name": "付款资料 1",
-          "url": "https://play.google.com/settings",
-          "description": "一年一次",
           "icon": ""
         },
         {
@@ -521,6 +507,27 @@ export const mockData = {
           "name": "真实账号地区",
           "url": "https://policies.google.com/country-association-form",
           "description": "",
+          "icon": ""
+        },
+        {
+          "id": "site-1797932441391",
+          "name": "YouTube 内容显示地区",
+          "url": "https://youtube.com/account",
+          "description": "YouTube 内容显示地区切换只影响首页推荐流、热门榜单地区，与会员结算区无关，随时可改",
+          "icon": ""
+        },
+        {
+          "id": "site-1797931600179",
+          "name": "Google Play 商店地区",
+          "url": "https://play.google.com/settings",
+          "description": "一年一次",
+          "icon": ""
+        },
+        {
+          "id": "site-1797931780649",
+          "name": "谷歌云控制台",
+          "url": "https://console.cloud.google.com/",
+          "description": "可以辅助验证登录，如果电脑上登不上反重力的话",
           "icon": ""
         }
       ]
