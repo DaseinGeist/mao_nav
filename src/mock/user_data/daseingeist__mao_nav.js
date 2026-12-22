@@ -488,6 +488,42 @@ export const mockData = {
           "icon": "https://nexmask.net/logo-420-light.png"
         }
       ]
+    },
+    {
+      "id": "category-1797931486968",
+      "icon": "🌐",
+      "name": "Google",
+      "order": 0,
+      "sites": [
+        {
+          "id": "site-1797931656492",
+          "name": "付款资料 2",
+          "url": "https://payments.google.com/settings",
+          "description": "谷歌商店的付款资料，家庭组看这个",
+          "icon": ""
+        },
+        {
+          "id": "site-1797931780649",
+          "name": "谷歌云控制台",
+          "url": "https://console.cloud.google.com/",
+          "description": "可以辅助验证登录，如果电脑上登不上反重力的话",
+          "icon": ""
+        },
+        {
+          "id": "site-1797931600179",
+          "name": "付款资料 1",
+          "url": "https://play.google.com/settings",
+          "description": "一年一次",
+          "icon": ""
+        },
+        {
+          "id": "site-1797931868612",
+          "name": "真实账号地区",
+          "url": "https://policies.google.com/country-association-form",
+          "description": "",
+          "icon": ""
+        }
+      ]
     }
   ],
   "title": "猫猫导航🐱",
