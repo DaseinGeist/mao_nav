@@ -572,6 +572,111 @@ export const mockData = {
           "url": "https://ipfinal.com/",
           "description": "",
           "icon": ""
+        },
+        {
+          "id": "site-1798044822508",
+          "name": "IPPure",
+          "url": "https://ippure.com",
+          "description": "查 IP 干不干净：欺诈分、家宽还是机房，一眼看清",
+          "icon": ""
+        },
+        {
+          "id": "site-1798044835531",
+          "name": "IP 咖啡",
+          "url": "https://ip.net.coffee/ip/",
+          "description": "一页汇总多家数据库，看你的 IP 被各家怎么判定",
+          "icon": ""
+        },
+        {
+          "id": "site-1798044845656",
+          "name": "IPIAI",
+          "url": "https://ipiai.net",
+          "description": "查 IP 质量好坏，有没有被标记风险",
+          "icon": ""
+        },
+        {
+          "id": "site-1798044855081",
+          "name": "CleanIP",
+          "url": "https://cleanip.io/",
+          "description": "查 IP 纯净度，判断这个 IP 脏不脏",
+          "icon": ""
+        },
+        {
+          "id": "site-1798044866092",
+          "name": "Cloudflare Radar",
+          "url": "https://radar.cloudflare.com/zh-cn/traffic/as1",
+          "description": "查一个 ASN（运营商网络）的流量和规模",
+          "icon": ""
+        },
+        {
+          "id": "site-1798044875390",
+          "name": "IPinfo",
+          "url": "https://ipinfo.io",
+          "description": "查 IP 在哪、哪家运营商、属于哪个 ASN",
+          "icon": ""
+        },
+        {
+          "id": "site-1798044885625",
+          "name": "IP2Location",
+          "url": "https://www.ip2location.com",
+          "description": "查 IP 的地理位置，精确到城市",
+          "icon": ""
+        },
+        {
+          "id": "site-1798044895088",
+          "name": "IP-API",
+          "url": "https://ip-api.com",
+          "description": "快速查 IP 归属地和运营商",
+          "icon": ""
+        },
+        {
+          "id": "site-1798044904846",
+          "name": "Scamalytics",
+          "url": "https://scamalytics.com/",
+          "description": "给 IP 打欺诈风险分，分越高越危险",
+          "icon": ""
+        },
+        {
+          "id": "site-1798044916017",
+          "name": "IPQualityScore",
+          "url": "https://www.ipqualityscore.com",
+          "description": "查 IP 是不是代理/VPN，欺诈风险多高",
+          "icon": ""
+        },
+        {
+          "id": "site-1798044928336",
+          "name": "BrowserLeaks",
+          "url": "https://browserleaks.com",
+          "description": "检测浏览器泄露了多少信息（IP、WebRTC、字体等）",
+          "icon": ""
+        },
+        {
+          "id": "site-1798044939304",
+          "name": "CreepJS",
+          "url": "https://abrahamjuliot.github.io/creepjs/",
+          "description": "检测浏览器指纹，看你能不能被网站认出来",
+          "icon": ""
+        },
+        {
+          "id": "site-1798044950530",
+          "name": "CleanIP TCP 指纹",
+          "url": "https://cleanip.io/browser-tools/tcp",
+          "description": "检测 TCP/IP 指纹和 IP 属地对不对得上",
+          "icon": ""
+        },
+        {
+          "id": "site-1798044961204",
+          "name": "CleanIP 泄露检测",
+          "url": "https://cleanip.io/leak",
+          "description": "检测 WebRTC/DNS 有没有泄露真实 IP",
+          "icon": ""
+        },
+        {
+          "id": "site-1798044971803",
+          "name": "Who 画像",
+          "url": "https://who.1ms.dog/zh-cn/",
+          "description": "看网站眼里的你：IP、设备、浏览器长什么样",
+          "icon": ""
         }
       ]
     }
