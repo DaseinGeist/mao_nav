@@ -519,7 +519,7 @@ export const mockData = {
         {
           "id": "site-1797932737267",
           "name": "Google Play订阅管理中心",
-          "url": "https://play.google.com/store/account/subscri ptions  11",
+          "url": "https://play.google.com/store/account/subscriptions",
           "description": "",
           "icon": ""
         },
@@ -549,28 +549,28 @@ export const mockData = {
           "id": "site-1795867126420",
           "name": "WhoProbe",
           "url": "https://who.hx10.eu.org/",
-          "description": "",
+          "description": "看网站能看到你什么：请求、网络和浏览器信号",
           "icon": ""
         },
         {
           "id": "site-1795867185658",
           "name": "IPCheck.ing",
           "url": "https://ipcheck.ing/",
-          "description": "",
+          "description": "查你的 IP 信息，顺带测各大网站通不通",
           "icon": ""
         },
         {
           "id": "site-1795867215073",
           "name": "IPSKK",
           "url": "https://ip.skk.moe/",
-          "description": "",
+          "description": "多线路查你的出口 IP，看分流实际走哪条",
           "icon": ""
         },
         {
           "id": "site-1796212209708",
           "name": "IP final",
           "url": "https://ipfinal.com/",
-          "description": "",
+          "description": "一站式查 IP 纯净度和归属地，还能测分流与浏览器环境",
           "icon": ""
         },
         {
