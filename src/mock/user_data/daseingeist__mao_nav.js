@@ -197,27 +197,6 @@ export const mockData = {
           "icon": "https://qn.ldxp.cn/29/763716bfd67916161fb3372807c60d.png"
         },
         {
-          "id": "site-1795867126420",
-          "name": "WhoProbe",
-          "url": "https://who.hx10.eu.org/",
-          "description": "",
-          "icon": ""
-        },
-        {
-          "id": "site-1795867185658",
-          "name": "IPCheck.ing",
-          "url": "https://ipcheck.ing/",
-          "description": "",
-          "icon": ""
-        },
-        {
-          "id": "site-1795867215073",
-          "name": "IPSKK",
-          "url": "https://ip.skk.moe/",
-          "description": "",
-          "icon": ""
-        },
-        {
           "id": "site-1795876087463",
           "name": "GmailBuy",
           "url": "https://gmailbuy.com/",
@@ -236,13 +215,6 @@ export const mockData = {
           "name": "SpiderAI",
           "url": "https://spiderai.fun/#usage",
           "description": "查看和分析你的 API 使用历史。",
-          "icon": ""
-        },
-        {
-          "id": "site-1796212209708",
-          "name": "IP final",
-          "url": "https://ipfinal.com/",
-          "description": "",
           "icon": ""
         }
       ]
@@ -562,6 +534,42 @@ export const mockData = {
           "id": "site-1797932804762",
           "name": "Google One / AI会员总后台",
           "url": "https://one.google.com",
+          "description": "",
+          "icon": ""
+        }
+      ]
+    },
+    {
+      "id": "category-1798043970793",
+      "icon": "📁",
+      "name": "🔍 IP检测",
+      "order": 6,
+      "sites": [
+        {
+          "id": "site-1795867126420",
+          "name": "WhoProbe",
+          "url": "https://who.hx10.eu.org/",
+          "description": "",
+          "icon": ""
+        },
+        {
+          "id": "site-1795867185658",
+          "name": "IPCheck.ing",
+          "url": "https://ipcheck.ing/",
+          "description": "",
+          "icon": ""
+        },
+        {
+          "id": "site-1795867215073",
+          "name": "IPSKK",
+          "url": "https://ip.skk.moe/",
+          "description": "",
+          "icon": ""
+        },
+        {
+          "id": "site-1796212209708",
+          "name": "IP final",
+          "url": "https://ipfinal.com/",
           "description": "",
           "icon": ""
         }
